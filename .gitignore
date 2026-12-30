@@ -1,0 +1,19 @@
+# Dependencias de Node.js
+node_modules/
+
+# Resultados de las pruebas
+test-results/
+
+# Reportes HTML de Playwright
+playwright-report/
+
+# Archivos temporales
+*.log
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Evidencias generadas en la carpeta principal
+evidencia-*.png
