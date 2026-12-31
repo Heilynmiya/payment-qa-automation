@@ -1,7 +1,6 @@
 # 💳 Payment QA Automation | Playwright + TypeScript
 
-[![Pruebas automatizadas](https://github.com/Heilynmiya/payment-qa-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/Heilynmiya/payment-qa-automation/actions/workflows/playwright.yml)
-
+[![Pruebas automatizadas con Playwright](https://github.com/Heilynmiya/payment-qa-automation/actions/workflows/playwright.yml/badge.svg)](https://github.com/Heilynmiya/payment-qa-automation/actions/workflows/playwright.yml)
 
 ## 🔗 Enlaces del proyecto
 
