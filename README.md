@@ -81,6 +81,10 @@ npx playwright show-report
 
 ## 📸 Evidencias
 
+### 💳 Simulador de pagos
+
+![Simulador de pagos](screenshots/simulador.png)
+
 Cada prueba genera automáticamente una captura de pantalla.
 
 Las evidencias se guardan en la carpeta `test-results` y se adjuntan al reporte HTML de Playwright.
